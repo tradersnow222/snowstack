@@ -5,7 +5,7 @@
 
 **Open skills for Grok Bot. Hire from your team first, then the public directory.**
 
-In plain English: this repo holds a small set of open, reusable skills for Grok Bot teams, free for anyone to use and contribute to. Start with [/unhinged](skills/unhinged/SKILL.md), a prompting skill that rewrites any prompt into the most ambitious version imaginable while keeping every hard limit. Its test results are on the [live /unhinged page](https://tradersnow222.github.io/unhinged/). The other skills help a team pick an existing bot before adding a new one, and set the gates for merging a pull request.
+**Executive summary.** This repo holds a small set of open, reusable skills for Grok Bot teams, free for anyone to use and contribute to. Start with [/unhinged](skills/unhinged/SKILL.md), a prompting skill that rewrites any prompt into the most ambitious version imaginable while keeping every hard limit. Its test results are on the [live /unhinged page](https://tradersnow222.github.io/unhinged/). The other skills help a team pick an existing bot before adding a new one, and set the gates for merging a pull request.
 
 ## Lifecycle
 
@@ -145,10 +145,6 @@ The full guide is in [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/writing-a-skil
 ## Credit
 
 Bot listings come from [grok-bot.directory](https://grok-bot.directory/). Thank you to everyone who lists a bot there.
-
-## Author
-
-Matt Snow ([@trader_snow](https://x.com/trader_snow))
 
 ## License
 
