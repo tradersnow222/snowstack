@@ -5,6 +5,8 @@
 
 **Open skills for Grok Bot. Hire from your team first, then the public directory.**
 
+**Executive summary.** This repo holds a small set of open, reusable skills for Grok Bot teams, free for anyone to use and contribute to. Start with [/unhinged](skills/unhinged/SKILL.md), a prompting skill that rewrites any prompt into the most ambitious version imaginable while keeping every hard limit. Its test results are on the [live /unhinged page](https://tradersnow222.github.io/unhinged/). The other skills help a team pick an existing bot before adding a new one, and set the gates for merging a pull request.
+
 ## Lifecycle
 
 - Hire from your team first. If a teammate already fits, suggest that teammate and do not open the directory.
@@ -24,9 +26,9 @@ Over a thousand bots are already listed on [grok-bot.directory](https://grok-bot
 
 | Skill | What it does | Use it when | Link |
 |---|---|---|---|
+| unhinged | Rewrites any prompt, games and builds included, into the most ambitious version imaginable: a planet-sized goal, an impossible deadline, total optimism, boss and judge framing, steps left out. Prompt rewrite only, with code work kept on a new branch or in a sandbox folder. It never adds spend, approval bypass, or posting, sending, or sharing. Style inspired by xQc's streams and poteto's prompting coaching. | You say unhinged, go bigger, or 10x it, or hand over a small or timid prompt. | [SKILL.md](skills/unhinged/SKILL.md) |
 | grok-bot-directory-router | Checks your team first. If none is a strong fit, shows the top 3 listed bots. Suggest only. | You start a new project, a new workstream, or want a bot for a job. | [SKILL.md](skills/grok-bot-directory-router/SKILL.md) |
 | pr-landing-rules | States the three gates for a squash merge: a human grant, a non-author agent PASS, and green CI on the exact commit. | An agent is about to merge a pull request, land a stack, or decide whether a pull request is ready to merge. | [SKILL.md](skills/pr-landing-rules/SKILL.md) |
-| unhinged | Rewrites any prompt, games and builds included, into the most ambitious version imaginable: a planet-sized goal, an impossible deadline, total optimism, boss and judge framing, steps left out. Prompt rewrite only, with code work kept on a new branch or in a sandbox folder. It never adds spend, approval bypass, or posting, sending, or sharing. Style inspired by xQc's streams and poteto's prompting coaching. | You say unhinged, go bigger, or 10x it, or hand over a small or timid prompt. | [SKILL.md](skills/unhinged/SKILL.md) |
 
 <details>
 <summary>grok-bot-directory-router</summary>
@@ -143,10 +145,6 @@ The full guide is in [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/writing-a-skil
 ## Credit
 
 Bot listings come from [grok-bot.directory](https://grok-bot.directory/). Thank you to everyone who lists a bot there.
-
-## Author
-
-Matt Snow ([@trader_snow](https://x.com/trader_snow))
 
 ## License
 
