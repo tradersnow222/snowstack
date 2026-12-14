@@ -16,6 +16,7 @@ Thanks for improving a skill. Keep the change small and easy to read.
   ```
 
   That second command runs every `skills/<name>/tests` directory, including `skills/grok-bot-directory-router/tests` and `skills/pr-landing-rules/tests` when that directory exists.
+- To add a prompt to the `/unhinged` test pack, follow [Add a test](skills/unhinged/tests/README.md#add-a-test).
 
 - Open a branch and a pull request. Do not commit straight to `main`.
 - Agents follow the landing rules in [skills/pr-landing-rules/SKILL.md](skills/pr-landing-rules/SKILL.md). The same rules for people, including the owner's checklist, are in [docs/landing.md](docs/landing.md).
