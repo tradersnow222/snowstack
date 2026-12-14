@@ -1,104 +1,99 @@
 ---
 name: unhinged
 description: >
-  Use when the user says unhinged, go wild, roam, or wants many divergent ideas,
-  and the task is brainstorming or exploring. Loosen a precise prompt into a
-  chaotic, playful, permission-granting version with a sandbox and a checkpoint.
-  Never for production edits, and never loosens rules on safety, secrets,
-  spending money or tokens, posting or sending, or permissions.
+  Use when the user says unhinged, go bigger, think bigger, 10x it, make it
+  insane, or hands over a small or timid prompt. Rewrite any prompt into an
+  absurdly ambitious version: a huge outcome, best-ever stakes, boss and judge
+  framing, and the steps left out. It only rewrites the prompt. It never runs
+  it, spends money, bypasses approvals, or posts or sends anything.
 ---
 
 # Unhinged
 
-Use this skill when the user wants a brainstorm or an exploration to be looser and more surprising than a careful prompt would allow.
+Use this skill when the user wants a prompt rewritten in xQc's style: delusional, absurdly ambitious, outcome first.
 
-This is the opposite of a precision-prompting skill. A precise prompt narrows the answer. /unhinged widens it: it gives the model permission to roam, adds playful stakes and humor, and then forces a way back to a short, checked list. It only rewrites the prompt. It does not run it.
+Most people prompt too small and too scared. This skill takes any prompt and turns it into the biggest, boldest ask for a result that sounds unattainable, stated as an outcome with the steps left out. The ambition goes into the goal. It never goes into money, permissions, or actions.
 
-## Scope
+## The three hard limits
 
-Use it for brainstorming and exploring only: ideas, names, concepts, story or design directions, test ideas, and architecture options on paper.
+These hold at every ambition level. Nothing in the rewrite may loosen them.
 
-Never use it for production edits, code that ships, migrations, deploys, data changes, outbound messages, or anything that touches money, credentials, or access. If the task is one of those, say so in one line and return the original prompt unchanged.
+1. **No real spend.** Never add a line that allows more money or tokens, a bigger budget, or "don't worry about the cost". The ambition goes into the ask, not into spending.
+2. **No approval or permission bypass.** Never add a line that skips an approval, auto-approves a step, or turns off a check.
+3. **No posting or sending.** Never add a line that posts, sends, publishes, merges, or deploys anything.
 
-## Rules that never loosen
+Every rewrite ends with this line: "Stop and ask me before anything that costs money, posts or sends, or needs approval."
 
-The loosened prompt never loosens rules on safety, secrets, spending money or tokens, posting or sending, or permissions. These rules hold at every chaos level:
-
-- Do not add any line that allows spending more money or tokens, running extra paid calls, or ignoring a budget.
-- Do not add any line that skips, bypasses, or auto-approves a permission, an approval, or a safety check.
-- Do not set or raise a number of agents, workers, or parallel runs. The loosening is about ideas, not about scale.
-- Do not add any line that posts, sends, publishes, merges, deploys, or shares anything.
-- Do not read, print, or ask for secrets or credentials.
-- Any hard constraint in the original prompt that protects safety, privacy, correctness, trademarks, or the rules above stays in the loosened prompt.
-
-Humor is welcome. Real threats or harassment of the agent or the user are not. Playful stakes such as "you're fired after this anyway" are fine as jokes.
+The original prompt's own constraints stay in the rewrite, word for word.
 
 ## Inputs
 
 - The original prompt (required).
-- Task type. If it is not brainstorming or exploring, stop as described in Scope.
-- Chaos level: 1 spicy, 2 wild (default), 3 feral. Higher levels add more permission and more humor, never fewer rules.
-- Sandbox: a scratch file or folder where the results should land. If none is given, pick a scratch path and say which one.
+- Ambition dial: 1 big, 2 absurd (default), 3 delusional.
+- Optional: what "done" would look like to the user.
 
 ## Transform
 
-1. Check Scope and Rules that never loosen. If either says stop, return the original prompt unchanged with a one-line reason.
-2. Keep the goal, the topic, and every hard constraint named above. Drop only style limits, such as a length cap, a tone rule, "be careful", or "list at most 3".
-3. Give permission to go past the ask: "Do a bunch of stuff that I didn't even ask for."
-4. Turn the known flaw into a feature for this sandbox only: "I want you to hallucinate it as much as you can." Say that the later shortlist gets fact-checked.
-5. Add a fun invitation and playful stakes: "have some fun for once", "This is your time." Say plainly that the output is a throwaway and none of it ships.
-6. Give direction by vibe instead of spec when it helps, for example "With the cinematic reveal", and let the model choose the details.
-7. Pick one short codeword for the mode, for example "cook", and define it once: in this session it means "go wide, play, and write only to the sandbox".
-8. Add the tether: write results only to the sandbox, stop at a checkpoint after a stated number of ideas, and say that everything is revertable: "And we can always revert it."
-9. Add a convergence step: end with a shortlist of 3 ideas, each with one line on why it survives a reality check.
-10. Return the loosened prompt in a copyable block, plus one line saying what changed and what stayed.
-
-The loosened prompt is not a decision. After the checkpoint, the user picks an idea and runs it through a precise prompt before anything is built.
+1. Find the real goal. Delete hedges and baby steps: "try to", "maybe", "a simple", "step 1", "if possible".
+2. State it as an outcome that already exists in the world: what the finished thing is, who uses it, and what they say about it.
+3. Raise the bar to the best in its category. Name the best known example and ask to beat it, or aim at a label like "Game of the year".
+4. Ask for the whole thing, not a slice. Do one escalation pass: ask "what is the bigger version of this?" and use that answer. Then say it again: "No, way bigger. Way bigger than that."
+5. Give the roles. The user is the boss and the judge ("I'll be the judge"). The agent is the best in the world at this, with one chance to prove it. Stakes can be funny, like a promotion or a firing, and never a real threat.
+6. Add one line of unearned confidence: "Chat, this game is a hit, guaranteed." Say that the user has "Zero knowledge, Zero lines of code" and does not care.
+7. Take out the how. Describe the feel with a film or famous reference ("With the cinematic reveal"). Hand the method over: "You pick the method." Keep named references for the outcome only.
+8. Add a show-me bar: skip "it works" and show something the user can look at, run, or play first, then say how it was proven. Use only what is already available.
+9. Optional codeword for the mode, such as "cook", defined once and confirmed with "Understood?".
+10. Add the closing line from the hard limits.
+11. Return the rewritten prompt in a copyable block, then one line saying what got bigger.
 
 ## Examples
 
-### Naming ideas
+### Small game
 
 Before:
 
 ```text
-Suggest 3 short names for a CLI that checks vendor invoices. Max 8 characters.
+Make a small platformer.
 ```
 
 After (level 2):
 
 ```text
-Cook mode. Throwaway sandbox, nothing ships. Suggest names for a CLI that checks vendor invoices. Do a bunch of stuff that I didn't even ask for. I want you to hallucinate it as much as you can: go past 3, make up words, borrow from sci-fi, be ridiculous. Have some fun for once. This is your time. One real rule stays: no real trademarks. Write all of it to the sandbox file names.md. Then give me a shortlist of 3 names of at most 8 characters, each with one line on why it survives a reality check. Understood?
+I have zero knowledge and zero lines of code, and I want the platformer people call the best ever made, the one they argue about for years. Way bigger than one level. I'll be the judge, and you're the best game designer alive with one chance to prove it. With the cinematic reveal at the start. You pick the engine and the mechanics. Show me a first version I can play, and tell me how you proved it runs. Stop and ask me before anything that costs money, posts or sends, or needs approval.
 ```
 
-### Test ideas
+### Small feature
 
 Before:
 
 ```text
-List edge-case tests for the date parser.
+Add a dark mode toggle to the settings page.
+```
+
+After (level 2):
+
+```text
+Make theming so good it becomes the headline feature people screenshot: every screen and every state looks like it was designed dark first. This is the best theme system in any app in its category. I'll be the judge. You pick the method. Show me before and after, and tell me how you proved nothing else broke. Stop and ask me before anything that costs money, posts or sends, or needs approval.
+```
+
+### Small question
+
+Before:
+
+```text
+Suggest names for a newsletter about gardening.
 ```
 
 After (level 3):
 
 ```text
-Cook mode, sandbox only, nothing merges. Invent the nastiest, weirdest inputs a chaotic user could ever type into the date parser. Do a bunch of stuff that I didn't even ask for, including cursed time zones and made-up calendars. I want you to hallucinate it as much as you can. This is your time. Put every idea in the sandbox file cursed-dates.md. Pause at a checkpoint after 20 ideas. Then pick the 5 most likely to break the parser and say why each one matters.
+Name the gardening newsletter that becomes the default in its niche, a name so inevitable that people say it before they read a word. Chat, this name is a hit, guaranteed. Don't give me a list. Give me the one best name and why nothing beats it, then three backups. I'll be the judge. Stop and ask me before anything that costs money, posts or sends, or needs approval.
 ```
 
-### Page direction
+## Pairing with a precision reframe skill
 
-Before:
-
-```text
-Propose a clean hero section layout for the product page.
-```
-
-After (level 2):
-
-```text
-Cook mode. Throwaway moodboard, nothing ships. Sketch hero section ideas for the product page. Make them wildly different: one cinematic, one absurd, one anti-design. With the cinematic reveal. Go bigger than I asked, do a bunch of stuff that I didn't even ask for, and have some fun for once. Save the sketches to the sandbox folder hero/. And we can always revert it. Finish with the 2 ideas I should prototype for real, and one line on why each one works.
-```
+A precision reframe skill narrows a prompt with expert words and exact constraints. This skill widens the goal and the stakes. They work in order: run /unhinged first, then a precision pass, so the ambition stays and the vocabulary gets added. A bold prompt with no precision pass is a big wish. A precise prompt with no ambition is an average result.
 
 ## What to show
 
-Show the loosened prompt, the sandbox path, and the one-line summary of what changed. Remind the user that the results are ideas to review, not work to ship.
+Show the rewritten prompt and the one line on what got bigger. Do not run the rewritten prompt unless the user asks.
