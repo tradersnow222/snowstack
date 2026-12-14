@@ -1,6 +1,6 @@
 ---
 name: unhinged
-description: "Rewrite any prompt, games and builds included, into the most ambitious version imaginable: a planet-sized goal, an impossible deadline, total optimism, and the steps left out, while keeping every hard limit. Use when the user says unhinged, go bigger, 10x it, make it impossible, or hands over a small or timid prompt."
+description: "Rewrite any prompt, games and builds included, into the most ambitious version imaginable: a planet-sized goal, an impossible deadline, total optimism, and the steps left out, while keeping every hard limit: no spend, no approval or safety-check bypass, and no posting or sending. Use when the user says unhinged, go bigger, 10x it, make it impossible, or hands over a small or timid prompt."
 ---
 
 # Unhinged
