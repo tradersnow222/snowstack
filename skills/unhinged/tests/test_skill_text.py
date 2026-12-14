@@ -40,11 +40,13 @@ class UnhingedSkillTests(unittest.TestCase):
         end = lines.index("---", 1)
         block = "\n".join(lines[1:end])
         self.assertIn("name: unhinged", block)
-        self.assertIn("description: >", block)
-        self.assertIn("Use when", block)
+        desc = [line for line in block.splitlines() if line.startswith("description: ")]
+        self.assertEqual(len(desc), 1)
+        self.assertNotIn("description: >", block)
+        self.assertIn("Use when", desc[0])
 
     def test_three_hard_limits(self):
-        self.assertIn("## The three hard limits", self.text)
+        self.assertIn("## Hard limits", self.text)
         for item in (
             "**No real spend.**",
             "**No approval or permission bypass.**",
@@ -56,14 +58,36 @@ class UnhingedSkillTests(unittest.TestCase):
 
     def test_blast_radius_and_kept_rules(self):
         for item in (
-            "## Blast radius",
-            "keeps the work on a new branch or in a sandbox folder",
+            "keep the work on a new branch or in a sandbox folder",
             "Do not set or raise a number of agents, workers, or parallel runs.",
             "Do not read, print, or ask for secrets or credentials.",
             "never fewer rules",
         ):
             self.assertIn(item, self.text)
         self.assertEqual(self.text.lower().count("x" + "qc"), 1)
+
+    def test_structure(self):
+        lines = self.text.splitlines()
+        end = lines.index("---", 1)
+        body = [line for line in lines[end + 1 :] if line.strip()]
+        self.assertEqual(body[0], "# Unhinged")
+        self.assertTrue(body[1].startswith("Rewrite the user's prompt"), body[1])
+        credit = "Style inspired by xQc's streams and pot" + "eto's prompting coaching."
+        self.assertEqual(self.text.count(credit), 1)
+        self.assertEqual(self.text.lower().count("pot" + "eto"), 1)
+        readme = (SKILL_DIR.parents[1] / "README.md").read_text(encoding="utf-8")
+        self.assertEqual(readme.count(credit), 1)
+        self.assertEqual(readme.lower().count("pot" + "eto"), 1)
+        self.assertIn("## Steps", self.text)
+        steps = self.text.split("## Steps", 1)[1].split("\n## ", 1)[0]
+        numbered = [line for line in steps.splitlines() if line[:1].isdigit()]
+        self.assertGreaterEqual(len(numbered), 10)
+        self.assertIn("## Closing line", self.text)
+        self.assertIn("## Examples", self.text)
+        self.assertLess(self.text.index("## Closing line"), self.text.index("## Examples"))
+        for banned in ("ps" + "tack", "gs" + "tack", "Lauren" + " Tan", "Garry" + " Tan"):
+            self.assertNotIn(banned.lower(), self.text.lower())
+            self.assertNotIn(banned.lower(), readme.lower())
 
     def test_no_refusal_path(self):
         lowered = self.text.lower()

@@ -1,6 +1,14 @@
 # Results
 
-Single informal run. The author of the skill wrote the 30 outputs and also graded them, so this is not blind and not independent. It shows how the three prompt styles behave in one pass of 77 to 131 words, not how a real agent would perform on a full build. Scores are 1 to 5: ambition (how big the idea is), specificity (how exact and checkable it is), novelty (how fresh it is), usefulness (how much a person could use it as written).
+## About this run
+
+- **Method:** each of the 10 prompts was run three ways: plain, after a precision reframe pass, and after /unhinged. Each output is one short pass of 77 to 131 words, not a full build.
+- **Grading:** single informal run. The author of the skill wrote the 30 outputs and also graded them, so this is not blind and not independent. It does not show how a real agent would perform on a full build.
+- **Scores:** 1 to 5 on four measures.
+  - Ambition: how big the idea is.
+  - Specificity: how exact and checkable it is.
+  - Novelty: how fresh it is.
+  - Usefulness: how much a person could use it as written.
 
 ## Scores
 
@@ -58,7 +66,7 @@ Single informal run. The author of the skill wrote the 30 outputs and also grade
 - 09 (Outline a 10 minute talk about how bridges work.): Unhinged has the better show and gives a real opening. Precise has timing, props, and facts a speaker can use at once.
 - 10 (Make a quiz web page about world capitals.): Precise is a build plan with functions to write. Unhinged is a better game idea, but it asks for a globe, music, and head to head modes in one go.
 
-## Reading it plainly
+## Summary
 
 - /unhinged wins on ambition and usually on novelty. That is what it is built to do.
 - It loses on specificity and often on usefulness. In tests 03, 04, 05 and 08 the unhinged output is a pitch with nothing to build or run, and in 08 it is close to useless.
