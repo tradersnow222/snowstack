@@ -69,7 +69,7 @@
 ## Summary
 
 - /unhinged now scores the ceiling on ambition in all ten tests (5.0) and 4.7 on novelty. Plain and precise outputs and scores are unchanged from the earlier run.
-- It still trails the precision reframe on specificity in every test and on usefulness in seven of ten. It ties on usefulness only where the task asks for ideas or a pitch (06, 07, 09).
+- It still trails the precision reframe on specificity in nine of ten tests (a tie in test 06) and on usefulness in seven of ten. It ties on usefulness only where the task asks for ideas or a pitch (06, 07, 09).
 - It is least useful on small, exact jobs (04, 05, 08), where the output describes the result and gives nothing to build or run.
 - Its specificity and usefulness averages are higher than in the previous /unhinged run, mostly because the new outputs name a title, a first deliverable, and a proof step. The grader is the same author, so treat the size of that rise as soft.
 - This supports running /unhinged first and a precision pass second.
