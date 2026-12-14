@@ -11,7 +11,7 @@ description: >
 
 # Unhinged
 
-Style inspired by xQc's streams.
+Style inspired by xQc's streams and poteto's prompting coaching.
 
 This skill rewrites a prompt in a delusional, absurdly ambitious, outcome-first style.
 
