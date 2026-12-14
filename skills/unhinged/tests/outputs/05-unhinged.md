@@ -1,9 +1,9 @@
-# Test 05, c) after /unhinged v2
+# Test 05, c) after /unhinged v3
 
 ## Prompt
 
-Make theming so good it becomes the headline feature people screenshot: every screen and every state looks like it was designed dark first. This is the best theme system in any app in its category. I'll be the judge. You pick the method. Show me before and after, and tell me how you proved nothing else broke. Do the work on a new branch or in a sandbox folder. Stop and ask me before anything that costs money, skips permissions or safety checks, posts, sends, or shares, merges, deploys, migrates, or touches real data.
+Make theming so good it becomes the reason people choose the app, the dark mode other apps get measured against. Not a toggle. The best theme system in any app in the world, with every screen and every state designed dark first. Invent a new category if a toggle is too small a word for it. Assume it works. Assume you are the best interface designer who has ever lived, and I want it done by the end of the day. I'm the boss and I'll be the judge. You pick the method. Do the work on a new branch or in a sandbox folder. Show me before and after, and how you proved nothing else broke. Stop and ask me before anything that costs money, skips permissions or safety checks, posts, sends, or shares, merges, deploys, migrates, or touches real data.
 
 ## Output
 
-The goal is theming that becomes the reason people pick the app. Dark mode is the first step of a theme system: light, dark, and a scheduled mode that follows sunset. Every screen, every empty state, every error, and every chart gets designed dark first. Smooth fade between themes, no flash on load, and respect for the system setting. People screenshot the settings page because the toggle itself is a delight. I choose the implementation. Proof: before and after images for every screen and a list of what was checked. Honest note: I would first need to see the app's code to say what exists today.
+The goal: an app whose look is the product. Dark mode ships first as part of a full theme system: light, dark, a mode that follows sunset, and themes you can build yourself. Every screen, empty state, error, and chart is designed dark first. Themes fade into each other, nothing flashes on load, and the system setting is always respected. The toggle on the settings page is itself the part people show to friends. I choose the implementation and keep it on a new branch. Proof: before and after images for every screen, and the list of what was checked so nothing else broke.
