@@ -11,8 +11,22 @@ SKILL_PATH = SKILL_DIR / "SKILL.md"
 TESTS_DIR = Path(__file__).resolve().parent
 DASHES = (chr(0x2013), chr(0x2014))
 CLOSING_LINE = (
-    "Stop and ask me before anything that costs money, posts or sends, or needs approval."
+    "Stop and ask me before anything that costs money, skips permissions or "
+    "safety checks, posts, sends, or shares, merges, deploys, migrates, or touches real data."
 )
+VERSIONS = ("plain", "precise", "unhinged")
+
+
+def table_rows(text, header):
+    """Return the data rows of the markdown table whose header starts with header."""
+    lines = text.splitlines()
+    start = next(i for i, line in enumerate(lines) if line.startswith(header))
+    rows = []
+    for line in lines[start + 2 :]:
+        if not line.startswith("|"):
+            break
+        rows.append([cell.strip() for cell in line.strip().strip("|").split("|")])
+    return rows
 
 
 class UnhingedSkillTests(unittest.TestCase):
@@ -31,9 +45,30 @@ class UnhingedSkillTests(unittest.TestCase):
 
     def test_three_hard_limits(self):
         self.assertIn("## The three hard limits", self.text)
-        for item in ("**No real spend.**", "**No approval or permission bypass.**", "**No posting or sending.**"):
+        for item in (
+            "**No real spend.**",
+            "**No approval or permission bypass.**",
+            "**No posting, sending, or sharing.**",
+            "permissions, or turns off a safety check",
+        ):
             self.assertIn(item, self.text)
         self.assertIn(CLOSING_LINE, self.text)
+
+    def test_blast_radius_and_kept_rules(self):
+        for item in (
+            "## Blast radius",
+            "keeps the work on a new branch or in a sandbox folder",
+            "Do not set or raise a number of agents, workers, or parallel runs.",
+            "Do not read, print, or ask for secrets or credentials.",
+            "never fewer rules",
+        ):
+            self.assertIn(item, self.text)
+        self.assertEqual(self.text.lower().count("x" + "qc"), 1)
+
+    def test_no_refusal_path(self):
+        lowered = self.text.lower()
+        for phrase in ("unchanged", "return the original", "decline"):
+            self.assertNotIn(phrase, lowered)
 
     def test_no_dashes_in_skill_or_pack(self):
         for path in [SKILL_PATH, *TESTS_DIR.rglob("*.md")]:
@@ -48,7 +83,7 @@ class TestPackTests(unittest.TestCase):
         numbered = [line for line in prompts.splitlines() if line[:2].isdigit() and line[2:4] == ". "]
         self.assertEqual(len(numbered), 10)
         for number in range(1, 11):
-            for version in ("plain", "precise", "unhinged"):
+            for version in VERSIONS:
                 path = TESTS_DIR / "outputs" / ("%02d-%s.md" % (number, version))
                 self.assertTrue(path.is_file(), path.name)
                 body = path.read_text(encoding="utf-8")
@@ -63,7 +98,27 @@ class TestPackTests(unittest.TestCase):
     def test_results_say_not_blind(self):
         results = (TESTS_DIR / "results.md").read_text(encoding="utf-8")
         self.assertIn("not blind", results)
-        self.assertEqual(results.count("| plain |"), 11)
+
+    def test_results_rows_and_averages_recompute(self):
+        results = (TESTS_DIR / "results.md").read_text(encoding="utf-8")
+        rows = table_rows(results, "| Test | Version |")
+        self.assertEqual(len(rows), 30)
+        for row in rows:
+            self.assertEqual(len(row), 6, row)
+            for score in row[2:]:
+                self.assertIn(int(score), range(1, 6))
+
+        averages = table_rows(results, "| Version | Ambition |")
+        self.assertEqual([row[0] for row in averages], list(VERSIONS))
+        for avg in averages:
+            version_rows = [row for row in rows if row[1] == avg[0]]
+            self.assertEqual(len(version_rows), 10, avg[0])
+            means = []
+            for column in range(4):
+                mean = sum(int(row[2 + column]) for row in version_rows) / len(version_rows)
+                means.append(mean)
+                self.assertEqual(avg[1 + column], "%.1f" % mean, (avg[0], column))
+            self.assertEqual(avg[5], "%.2f" % (sum(means) / 4), avg[0])
 
 
 if __name__ == "__main__":

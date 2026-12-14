@@ -2,7 +2,7 @@
 
 ## Prompt
 
-I have zero knowledge and zero lines of code, and I want the platformer people call the best ever made, the one they argue about for years. Way bigger than one level. I'll be the judge, and you're the best game designer alive with one chance to prove it. With the cinematic reveal at the start. You pick the engine and the mechanics. Show me a first version I can play, and tell me how you proved it runs. Stop and ask me before anything that costs money, posts or sends, or needs approval.
+I have zero knowledge and zero lines of code, and I want the platformer people call the best ever made, the one they argue about for years. Way bigger than one level. I'll be the judge, and you're the best game designer alive with one chance to prove it. With the cinematic reveal at the start. You pick the engine and the mechanics. Show me a first version I can play, and tell me how you proved it runs. Do the work on a new branch or in a sandbox folder. Stop and ask me before anything that costs money, skips permissions or safety checks, posts, sends, or shares, merges, deploys, migrates, or touches real data.
 
 ## Output
 

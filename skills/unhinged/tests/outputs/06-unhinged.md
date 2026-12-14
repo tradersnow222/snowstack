@@ -2,7 +2,7 @@
 
 ## Prompt
 
-Name the gardening newsletter that becomes the default in its niche, a name so inevitable that people say it before they read a word. Chat, this name is a hit, guaranteed. Don't give me a list. Give me the one best name and why nothing beats it, then three backups. I'll be the judge. Stop and ask me before anything that costs money, posts or sends, or needs approval.
+Name the gardening newsletter that becomes the default in its niche, a name so inevitable that people say it before they read a word. Chat, this name is a hit, guaranteed. Don't give me a list. Give me the one best name and why nothing beats it, then three backups. I'll be the judge. Stop and ask me before anything that costs money, skips permissions or safety checks, posts, sends, or shares, merges, deploys, migrates, or touches real data.
 
 ## Output
 

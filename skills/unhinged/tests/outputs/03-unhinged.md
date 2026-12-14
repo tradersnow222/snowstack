@@ -2,7 +2,7 @@
 
 ## Prompt
 
-I have zero knowledge and I want the best racing game ever made, the one where the first corner makes people say wow. Way bigger than one track. Come up with a nice progression for the cars. I'll be the judge, and you're the best racing designer alive. With the cinematic reveal before the green light. You pick everything about how. Show me something I can drive and tell me how you proved it works. Stop and ask me before anything that costs money, posts or sends, or needs approval.
+I have zero knowledge and I want the best racing game ever made, the one where the first corner makes people say wow. Way bigger than one track. Come up with a nice progression for the cars. I'll be the judge, and you're the best racing designer alive. With the cinematic reveal before the green light. You pick everything about how. Show me something I can drive and tell me how you proved it works. Do the work on a new branch or in a sandbox folder. Stop and ask me before anything that costs money, skips permissions or safety checks, posts, sends, or shares, merges, deploys, migrates, or touches real data.
 
 ## Output
 

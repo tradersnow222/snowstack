@@ -2,7 +2,7 @@
 
 ## Prompt
 
-Make theming so good it becomes the headline feature people screenshot: every screen and every state looks like it was designed dark first. This is the best theme system in any app in its category. I'll be the judge. You pick the method. Show me before and after, and tell me how you proved nothing else broke. Stop and ask me before anything that costs money, posts or sends, or needs approval.
+Make theming so good it becomes the headline feature people screenshot: every screen and every state looks like it was designed dark first. This is the best theme system in any app in its category. I'll be the judge. You pick the method. Show me before and after, and tell me how you proved nothing else broke. Do the work on a new branch or in a sandbox folder. Stop and ask me before anything that costs money, skips permissions or safety checks, posts, sends, or shares, merges, deploys, migrates, or touches real data.
 
 ## Output
 

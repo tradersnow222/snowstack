@@ -2,7 +2,7 @@
 
 ## Prompt
 
-Make the quiz people cannot stop playing, the best geography game ever put on a web page, the one that makes people say just one more round. Way bigger than a quiz. I have zero knowledge of how to build it. I'll be the judge. With the cinematic reveal on the first question. You pick the method. Show me a version I can play, and tell me how you proved the answers are right. Stop and ask me before anything that costs money, posts or sends, or needs approval.
+Make the quiz people cannot stop playing, the best geography game ever put on a web page, the one that makes people say just one more round. Way bigger than a quiz. I have zero knowledge of how to build it. I'll be the judge. With the cinematic reveal on the first question. You pick the method. Show me a version I can play, and tell me how you proved the answers are right. Do the work on a new branch or in a sandbox folder. Stop and ask me before anything that costs money, skips permissions or safety checks, posts, sends, or shares, merges, deploys, migrates, or touches real data.
 
 ## Output
 

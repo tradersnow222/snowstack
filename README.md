@@ -26,7 +26,7 @@ Over a thousand bots are already listed on [grok-bot.directory](https://grok-bot
 |---|---|---|---|
 | grok-bot-directory-router | Checks your team first. If none is a strong fit, shows the top 3 listed bots. Suggest only. | You start a new project, a new workstream, or want a bot for a job. | [SKILL.md](skills/grok-bot-directory-router/SKILL.md) |
 | pr-landing-rules | States the three gates for a squash merge: a human grant, a non-author agent PASS, and green CI on the exact commit. | An agent is about to merge a pull request, land a stack, or decide whether a pull request is ready to merge. | [SKILL.md](skills/pr-landing-rules/SKILL.md) |
-| unhinged | Rewrites any prompt into an absurdly ambitious, outcome-first version in xQc's style: a huge goal, best-ever stakes, boss and judge framing, steps left out. Prompt rewrite only. It never adds spend, approval bypass, or posting or sending. | You say unhinged, go bigger, or 10x it, or hand over a small or timid prompt. | [SKILL.md](skills/unhinged/SKILL.md) |
+| unhinged | Rewrites any prompt, games and builds included, into an absurdly ambitious, outcome-first version: a huge goal, best-ever stakes, boss and judge framing, steps left out. Prompt rewrite only, with code work kept on a new branch or in a sandbox folder. It never adds spend, approval bypass, or posting, sending, or sharing. Style inspired by xQc's streams. | You say unhinged, go bigger, or 10x it, or hand over a small or timid prompt. | [SKILL.md](skills/unhinged/SKILL.md) |
 
 <details>
 <summary>grok-bot-directory-router</summary>

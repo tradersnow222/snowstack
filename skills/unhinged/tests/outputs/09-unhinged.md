@@ -2,7 +2,7 @@
 
 ## Prompt
 
-Outline the talk that people say changed how they look at every bridge for the rest of their lives: the best 10 minutes on engineering ever given to a general audience. I'll be the judge. Way bigger than a lecture. With the cinematic reveal in the first 30 seconds. You pick the structure. Show me the opening minute word for word, and tell me how you checked the facts. Stop and ask me before anything that costs money, posts or sends, or needs approval.
+Outline the talk that people say changed how they look at every bridge for the rest of their lives: the best 10 minutes on engineering ever given to a general audience. I'll be the judge. Way bigger than a lecture. With the cinematic reveal in the first 30 seconds. You pick the structure. Show me the opening minute word for word, and tell me how you checked the facts. Stop and ask me before anything that costs money, skips permissions or safety checks, posts, sends, or shares, merges, deploys, migrates, or touches real data.
 
 ## Output
 

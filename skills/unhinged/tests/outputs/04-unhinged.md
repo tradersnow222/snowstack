@@ -2,7 +2,7 @@
 
 ## Prompt
 
-Write the README that makes this the most loved to-do app in its category. A stranger understands it in 30 seconds and is using it one command later. Beat the best READMEs on GitHub. I'll be the judge. You pick the structure. Show me the first screen first, then tell me how you checked every example is true. Stop and ask me before anything that costs money, posts or sends, or needs approval.
+Write the README that makes this the most loved to-do app in its category. A stranger understands it in 30 seconds and is using it one command later. Beat the best READMEs on GitHub. I'll be the judge. You pick the structure. Show me the first screen first, then tell me how you checked every example is true. Do the work on a new branch or in a sandbox folder. Stop and ask me before anything that costs money, skips permissions or safety checks, posts, sends, or shares, merges, deploys, migrates, or touches real data.
 
 ## Output
 

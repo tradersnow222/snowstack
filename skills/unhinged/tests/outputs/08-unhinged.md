@@ -2,7 +2,7 @@
 
 ## Prompt
 
-Write the photo renaming tool that people call the best file tool ever made: it takes any mess of photos from any year and any device and leaves a perfect, searchable library. Way bigger than one folder. I'll be the judge. I have zero knowledge of how this works, you pick the method. Show me a run on sample files I can look at, and tell me how you proved nothing got lost. Stop and ask me before anything that costs money, posts or sends, or needs approval.
+Write the photo renaming tool that people call the best file tool ever made: it takes any mess of photos from any year and any device and leaves a perfect, searchable library. Way bigger than one folder. I'll be the judge. I have zero knowledge of how this works, you pick the method. Show me a run on sample files I can look at, and tell me how you proved nothing got lost. Do the work on a new branch or in a sandbox folder. Stop and ask me before anything that costs money, skips permissions or safety checks, posts, sends, or shares, merges, deploys, migrates, or touches real data.
 
 ## Output
 

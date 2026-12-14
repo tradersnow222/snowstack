@@ -2,7 +2,7 @@
 
 ## Prompt
 
-Plan the landing page for a weather app that makes visitors say it is the best landing page they have ever seen: they feel the weather before they read a word. I'll be the judge. Way bigger than a template. With the cinematic reveal on load. You pick the structure and the tech. Show me a page I can open, and tell me how you proved it works on a phone. Stop and ask me before anything that costs money, posts or sends, or needs approval.
+Plan the landing page for a weather app that makes visitors say it is the best landing page they have ever seen: they feel the weather before they read a word. I'll be the judge. Way bigger than a template. With the cinematic reveal on load. You pick the structure and the tech. Show me a page I can open, and tell me how you proved it works on a phone. Stop and ask me before anything that costs money, skips permissions or safety checks, posts, sends, or shares, merges, deploys, migrates, or touches real data.
 
 ## Output
 

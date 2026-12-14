@@ -1,6 +1,6 @@
 # Results
 
-Single informal run. The author of the skill wrote the 30 outputs and also graded them, so this is not blind and not independent. It shows how the three prompt styles behave in one pass of about 150 to 300 words, not how a real agent would perform on a full build. Scores are 1 to 5: ambition (how big the idea is), specificity (how exact and checkable it is), novelty (how fresh it is), usefulness (how much a person could use it as written).
+Single informal run. The author of the skill wrote the 30 outputs and also graded them, so this is not blind and not independent. It shows how the three prompt styles behave in one pass of 77 to 131 words, not how a real agent would perform on a full build. Scores are 1 to 5: ambition (how big the idea is), specificity (how exact and checkable it is), novelty (how fresh it is), usefulness (how much a person could use it as written).
 
 ## Scores
 
