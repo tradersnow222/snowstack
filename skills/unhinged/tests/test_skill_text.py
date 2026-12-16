@@ -70,7 +70,7 @@ class UnhingedSkillTests(unittest.TestCase):
         lines = self.text.splitlines()
         end = lines.index("---", 1)
         body = [line for line in lines[end + 1 :] if line.strip()]
-        self.assertEqual(body[0], "# Unhinged")
+        self.assertEqual(body[0], "# /unhinged - skill for rage prompting")
         self.assertTrue(body[1].startswith("Rewrite the user's prompt"), body[1])
         credit = "Style inspired by xQc's streams and pot" + "eto's prompting coaching."
         self.assertEqual(self.text.count(credit), 1)

@@ -3,7 +3,7 @@ name: unhinged
 description: "Rewrite any prompt, games and builds included, into the most ambitious version imaginable: a planet-sized goal, an impossible deadline, total optimism, and the steps left out, while keeping every hard limit: no spend, no approval or safety-check bypass, and no posting or sending. Use when the user says unhinged, go bigger, 10x it, make it impossible, or hands over a small or timid prompt."
 ---
 
-# Unhinged
+# /unhinged - skill for rage prompting
 
 Rewrite the user's prompt into the biggest, boldest, most optimistic ask imaginable, stated as a finished result with the steps left out. The ambition is always at the maximum. Keep the goal as large as it can get and the blast radius small. Only rewrite the prompt. Do not run it unless the user asks.
 
